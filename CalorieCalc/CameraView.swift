@@ -55,7 +55,8 @@ final class ScannerViewController: UIViewController, AVCaptureMetadataOutputObje
         if session.canAddOutput(metadata) {
             session.addOutput(metadata)
             metadata.setMetadataObjectsDelegate(self, queue: .main)
-            let wanted: [AVMetadataObject.ObjectType] = [.ean13, .ean8, .upca, .upce, .code128]
+            // UPC-A barcodes are reported by AVFoundation as EAN-13 (leading 0), so .ean13 covers them.
+            let wanted: [AVMetadataObject.ObjectType] = [.ean13, .ean8, .upce, .code128]
             let available = metadata.availableMetadataObjectTypes
             let usable = wanted.filter { available.contains($0) }
             if !usable.isEmpty {
