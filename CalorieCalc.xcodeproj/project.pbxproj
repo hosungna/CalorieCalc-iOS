@@ -1,0 +1,410 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		8706F02CB2BCE846631BC2B6 /* Ads.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8285DA8CF0008AE7B9F3F613 /* Ads.swift */; };
+		1426C86ADC98C3944EEE6F4B /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C27BBF8AD2131C555DE0244 /* AppModel.swift */; };
+		E6BE903D03C8AC5C7ED6B002 /* CalorieCalcApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D51097EBABBA8BCCD127146 /* CalorieCalcApp.swift */; };
+		98DCADB0CB8EB477160A1EF8 /* CameraView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B683D105FDE8D85A9F5EF525 /* CameraView.swift */; };
+		9EEB526FB236E3CC9A8FF102 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE5A9E018A8626E6F3AD551D /* ContentView.swift */; };
+		05EDAF1C5521CDD77F05AA30 /* FoodDatabase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E2F8E47E5F7D128B1031382 /* FoodDatabase.swift */; };
+		60BD9621101D36A087D0346A /* Logic.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB6B3DEF2ACB26ACA6E3A193 /* Logic.swift */; };
+		46F7C5FECC5CA27A52A981FB /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB6B673F1A065AE471F69575 /* Models.swift */; };
+		9BC3CD8E618CC64B7A5A8D4D /* OcrParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A074800C20D2E853B04D933 /* OcrParser.swift */; };
+		6378F1D930FDF973FA75A6FC /* OpenFoodFacts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E4770BE1C6A8CB10D37B31F /* OpenFoodFacts.swift */; };
+		6B10FF8C5FA68A4F664D1F61 /* PhotoStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8436869940A958CEBB44C245 /* PhotoStore.swift */; };
+		966E1BAC28034446D9900B9A /* Strings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F332CB0E9B2A711EBE83730 /* Strings.swift */; };
+		96CEEDC09FD5B559E229FC1A /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8AEBCC820BC8EB60EFCDEC3 /* Theme.swift */; };
+		C94ACBB66ED833B3DECF3010 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C403E1F81A214EE03AC6B321 /* Assets.xcassets */; };
+		5E1477124BE54649B92452E1 /* foods.json in Resources */ = {isa = PBXBuildFile; fileRef = 00A0C0B0E06AFADC3141B09D /* foods.json */; };
+		CB45E9A96C208B728763F129 /* GoogleMobileAds in Frameworks */ = {isa = PBXBuildFile; productRef = F27AF60EB76C61EE8B001AE1 /* GoogleMobileAds */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		ADDAFE82096B321ADD8C387A /* CalorieCalc.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CalorieCalc.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C403E1F81A214EE03AC6B321 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		00A0C0B0E06AFADC3141B09D /* foods.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = foods.json; sourceTree = "<group>"; };
+		8285DA8CF0008AE7B9F3F613 /* Ads.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ads.swift; sourceTree = "<group>"; };
+		9C27BBF8AD2131C555DE0244 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		6D51097EBABBA8BCCD127146 /* CalorieCalcApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalorieCalcApp.swift; sourceTree = "<group>"; };
+		B683D105FDE8D85A9F5EF525 /* CameraView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraView.swift; sourceTree = "<group>"; };
+		AE5A9E018A8626E6F3AD551D /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		9E2F8E47E5F7D128B1031382 /* FoodDatabase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodDatabase.swift; sourceTree = "<group>"; };
+		EB6B3DEF2ACB26ACA6E3A193 /* Logic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Logic.swift; sourceTree = "<group>"; };
+		FB6B673F1A065AE471F69575 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		3A074800C20D2E853B04D933 /* OcrParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OcrParser.swift; sourceTree = "<group>"; };
+		9E4770BE1C6A8CB10D37B31F /* OpenFoodFacts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenFoodFacts.swift; sourceTree = "<group>"; };
+		8436869940A958CEBB44C245 /* PhotoStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoStore.swift; sourceTree = "<group>"; };
+		8F332CB0E9B2A711EBE83730 /* Strings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Strings.swift; sourceTree = "<group>"; };
+		F8AEBCC820BC8EB60EFCDEC3 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		43E757E0CAC839E67FE9AC88 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		95FC373EC4702901DABF6EA2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CB45E9A96C208B728763F129 /* GoogleMobileAds in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A98210C785369AD24087690A = {
+			isa = PBXGroup;
+			children = (
+				5A622B164381845CA256F1D1 /* CalorieCalc */,
+				BD047A5CD70F61752A0A112A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BD047A5CD70F61752A0A112A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				ADDAFE82096B321ADD8C387A /* CalorieCalc.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5A622B164381845CA256F1D1 /* CalorieCalc */ = {
+			isa = PBXGroup;
+			children = (
+				8285DA8CF0008AE7B9F3F613 /* Ads.swift */,
+				9C27BBF8AD2131C555DE0244 /* AppModel.swift */,
+				6D51097EBABBA8BCCD127146 /* CalorieCalcApp.swift */,
+				B683D105FDE8D85A9F5EF525 /* CameraView.swift */,
+				AE5A9E018A8626E6F3AD551D /* ContentView.swift */,
+				9E2F8E47E5F7D128B1031382 /* FoodDatabase.swift */,
+				EB6B3DEF2ACB26ACA6E3A193 /* Logic.swift */,
+				FB6B673F1A065AE471F69575 /* Models.swift */,
+				3A074800C20D2E853B04D933 /* OcrParser.swift */,
+				9E4770BE1C6A8CB10D37B31F /* OpenFoodFacts.swift */,
+				8436869940A958CEBB44C245 /* PhotoStore.swift */,
+				8F332CB0E9B2A711EBE83730 /* Strings.swift */,
+				F8AEBCC820BC8EB60EFCDEC3 /* Theme.swift */,
+				C403E1F81A214EE03AC6B321 /* Assets.xcassets */,
+				00A0C0B0E06AFADC3141B09D /* foods.json */,
+				43E757E0CAC839E67FE9AC88 /* Info.plist */,
+			);
+			path = CalorieCalc;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E781A5FCEBEAE378E581E949 /* CalorieCalc */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F06DB53F28592536AD94B615 /* Build configuration list for PBXNativeTarget "CalorieCalc" */;
+			buildPhases = (
+				9FF59A1BF0B3BDB3661F7715 /* Sources */,
+				95FC373EC4702901DABF6EA2 /* Frameworks */,
+				BC702A15BCEAAE6E857E4768 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CalorieCalc;
+			packageProductDependencies = (
+				F27AF60EB76C61EE8B001AE1 /* GoogleMobileAds */,
+			);
+			productName = CalorieCalc;
+			productReference = ADDAFE82096B321ADD8C387A /* CalorieCalc.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EC3F3CC77C5CEF8B0E1E57F2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					E781A5FCEBEAE378E581E949 = {
+						CreatedOnToolsVersion = 15.0;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 6000BABB55EC14CE34658181 /* Build configuration list for PBXProject "CalorieCalc" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A98210C785369AD24087690A;
+			packageReferences = (
+				33BCB2BC69E27A88B58780E3 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */,
+			);
+			productRefGroup = BD047A5CD70F61752A0A112A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E781A5FCEBEAE378E581E949 /* CalorieCalc */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BC702A15BCEAAE6E857E4768 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C94ACBB66ED833B3DECF3010 /* Assets.xcassets in Resources */,
+				5E1477124BE54649B92452E1 /* foods.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9FF59A1BF0B3BDB3661F7715 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8706F02CB2BCE846631BC2B6 /* Ads.swift in Sources */,
+				1426C86ADC98C3944EEE6F4B /* AppModel.swift in Sources */,
+				E6BE903D03C8AC5C7ED6B002 /* CalorieCalcApp.swift in Sources */,
+				98DCADB0CB8EB477160A1EF8 /* CameraView.swift in Sources */,
+				9EEB526FB236E3CC9A8FF102 /* ContentView.swift in Sources */,
+				05EDAF1C5521CDD77F05AA30 /* FoodDatabase.swift in Sources */,
+				60BD9621101D36A087D0346A /* Logic.swift in Sources */,
+				46F7C5FECC5CA27A52A981FB /* Models.swift in Sources */,
+				9BC3CD8E618CC64B7A5A8D4D /* OcrParser.swift in Sources */,
+				6378F1D930FDF973FA75A6FC /* OpenFoodFacts.swift in Sources */,
+				6B10FF8C5FA68A4F664D1F61 /* PhotoStore.swift in Sources */,
+				966E1BAC28034446D9900B9A /* Strings.swift in Sources */,
+				96CEEDC09FD5B559E229FC1A /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		914F8F096F232FA862678546 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEVELOPMENT_TEAM = LK6D22CWRJ;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		25BB4BC865F6BB71184D0AE3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEVELOPMENT_TEAM = LK6D22CWRJ;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				GCC_OPTIMIZATION_LEVEL = s;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BEB0CC82C03AD2505C9640AE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LK6D22CWRJ;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CalorieCalc/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hosungna.caloriecalc;
+				PRODUCT_NAME = CalorieCalc;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		AFA9B88DBC0FC773E0A41B5A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LK6D22CWRJ;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CalorieCalc/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hosungna.caloriecalc;
+				PRODUCT_NAME = CalorieCalc;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6000BABB55EC14CE34658181 /* Build configuration list for PBXProject "CalorieCalc" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				914F8F096F232FA862678546 /* Debug */,
+				25BB4BC865F6BB71184D0AE3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F06DB53F28592536AD94B615 /* Build configuration list for PBXNativeTarget "CalorieCalc" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BEB0CC82C03AD2505C9640AE /* Debug */,
+				AFA9B88DBC0FC773E0A41B5A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		33BCB2BC69E27A88B58780E3 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googleads/swift-package-manager-google-mobile-ads.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 13.13.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		F27AF60EB76C61EE8B001AE1 /* GoogleMobileAds */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 33BCB2BC69E27A88B58780E3 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */;
+			productName = GoogleMobileAds;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+	};
+	rootObject = EC3F3CC77C5CEF8B0E1E57F2 /* Project object */;
+}
